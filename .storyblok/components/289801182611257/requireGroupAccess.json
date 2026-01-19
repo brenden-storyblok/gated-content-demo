@@ -1,0 +1,38 @@
+{
+  "name": "requireGroupAccess",
+  "display_name": null,
+  "description": "Used to hide components on the page if a user doesn't belong to the specified groups",
+  "created_at": "2026-01-14T08:38:59.464Z",
+  "updated_at": "2026-01-14T08:39:49.742Z",
+  "id": 133899630455958,
+  "schema": {
+    "groups": {
+      "type": "options",
+      "pos": 0,
+      "id": "HKUN06M4Tc2gVxaYAMcb5Q",
+      "source": "internal",
+      "datasource_slug": "access-groups",
+      "exclude_empty_option": true
+    },
+    "content": {
+      "type": "bloks",
+      "pos": 1,
+      "id": "qlghJYTwQ-GWJOh_yRY5dw"
+    }
+  },
+  "image": null,
+  "preview_field": null,
+  "is_root": false,
+  "preview_tmpl": null,
+  "is_nestable": true,
+  "all_presets": [],
+  "preset_id": null,
+  "real_name": "requireGroupAccess",
+  "component_group_uuid": null,
+  "color": null,
+  "icon": null,
+  "internal_tags_list": [],
+  "internal_tag_ids": [],
+  "content_type_asset_preview": null,
+  "metadata": {}
+}

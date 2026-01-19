@@ -1,0 +1,42 @@
+[
+  {
+    "id": 133226491329092,
+    "name": "Access Groups",
+    "slug": "access-groups",
+    "dimensions": [],
+    "created_at": "2026-01-12T10:59:58.856Z",
+    "updated_at": "2026-01-12T10:59:58.856Z",
+    "entries": [
+      {
+        "id": 133636340931646,
+        "name": "All Authenticated Members",
+        "value": "allAuthenticated",
+        "dimension_value": ""
+      },
+      {
+        "id": 133226574611251,
+        "name": "All Brand ABC Employees",
+        "value": "brandAbc",
+        "dimension_value": ""
+      },
+      {
+        "id": 133226621485906,
+        "name": "All Retail",
+        "value": "retail",
+        "dimension_value": ""
+      },
+      {
+        "id": 133226664452976,
+        "name": "Ambassadors",
+        "value": "ambassadors",
+        "dimension_value": ""
+      },
+      {
+        "id": 133226698699655,
+        "name": "Premium Members",
+        "value": "premium",
+        "dimension_value": ""
+      }
+    ]
+  }
+]

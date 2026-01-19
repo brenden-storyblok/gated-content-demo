@@ -1,0 +1,72 @@
+{
+  "name": "article",
+  "display_name": null,
+  "description": "",
+  "created_at": "2026-01-12T10:52:15.725Z",
+  "updated_at": "2026-01-15T13:49:12.418Z",
+  "id": 133224594346112,
+  "schema": {
+    "requiredGroups": {
+      "type": "options",
+      "pos": 0,
+      "field_type": "storyblok-tags",
+      "options": [
+        {
+          "name": "placeholder",
+          "value": ""
+        }
+      ],
+      "source": "internal",
+      "exclude_empty_option": true,
+      "id": "p0jg80rJS0uRKeUEiKx2iA",
+      "datasource_slug": "access-groups",
+      "default_value": "['retail']"
+    },
+    "title": {
+      "type": "text",
+      "pos": 1,
+      "id": "KAHpUjaXSYy8ps9-pkkx3Q"
+    },
+    "teaser": {
+      "type": "text",
+      "pos": 2,
+      "id": "_QA2io2tQ-yuwoAQK80vpQ"
+    },
+    "image": {
+      "type": "asset",
+      "pos": 3,
+      "id": "qGZVJXdRTdaJqTRqkHpx7Q"
+    },
+    "content": {
+      "type": "richtext",
+      "pos": 4,
+      "id": "0UnMSrx7TU-H0LE6x_S_Gg"
+    },
+    "tab-a3ee2aa3-196a-40db-882c-e990cc7b35cf": {
+      "display_name": "Access",
+      "keys": [
+        "roles",
+        "allowedGroups",
+        "requiredGroups"
+      ],
+      "pos": 5,
+      "type": "tab",
+      "id": "o-4qoxlqQNuILOmQzHs1zw"
+    }
+  },
+  "image": null,
+  "preview_field": null,
+  "is_root": true,
+  "preview_tmpl": null,
+  "is_nestable": true,
+  "all_presets": [],
+  "preset_id": null,
+  "real_name": "article",
+  "component_group_uuid": null,
+  "color": null,
+  "icon": null,
+  "internal_tags_list": [],
+  "internal_tag_ids": [],
+  "content_type_asset_preview": null,
+  "metadata": {}
+}
